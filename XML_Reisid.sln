@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XML_Reisid", "XML_Reisid.csproj", "{2C2A9C0C-1445-4192-9ED0-24FEFFC5B26D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2C2A9C0C-1445-4192-9ED0-24FEFFC5B26D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C2A9C0C-1445-4192-9ED0-24FEFFC5B26D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C2A9C0C-1445-4192-9ED0-24FEFFC5B26D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C2A9C0C-1445-4192-9ED0-24FEFFC5B26D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F82FAE13-50F0-4A07-A409-2613B4D473A0}
+	EndGlobalSection
+EndGlobal

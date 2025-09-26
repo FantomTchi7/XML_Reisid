@@ -1,0 +1,457 @@
+﻿<Reisid>
+	<Reis>
+		<Root>Reisid</Root>
+		<Reisid>
+			<Reis>
+				<reis_id>1</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Alexandria Homestead Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Dos Lagunas Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>4811.95</Kaugus_km>
+					<Kestus_tunnid>3.98</Kestus_tunnid>
+					<Reisijate_arv>1</Reisijate_arv>
+					<Lennufirma_nimi>Lazz</Lennufirma_nimi>
+					<Piletihind>932.92</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>2</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Telegraph Harbour Seaplane Base</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Luxembourg-Findel International Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>4855.23</Kaugus_km>
+					<Kestus_tunnid>5.94</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Fatz</Lennufirma_nimi>
+					<Piletihind>559.84</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>3</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Santa Rosa Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Licenciado Gustavo Díaz Ordaz International Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>3974.36</Kaugus_km>
+					<Kestus_tunnid>12.77</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Bubblebox</Lennufirma_nimi>
+					<Piletihind>441.21</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>4</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Hólmavík Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Karl Stefan Memorial Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>4156.16</Kaugus_km>
+					<Kestus_tunnid>2.57</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Geba</Lennufirma_nimi>
+					<Piletihind>386.47</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>5</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Mustique Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Juanda International Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>2584.44</Kaugus_km>
+					<Kestus_tunnid>4.91</Kestus_tunnid>
+					<Reisijate_arv>5</Reisijate_arv>
+					<Lennufirma_nimi>Quaxo</Lennufirma_nimi>
+					<Piletihind>247.13</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>6</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Creston Valley Regional Airport - Art Sutcliffe Field</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Los Alamos Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>6000.88</Kaugus_km>
+					<Kestus_tunnid>18.62</Kestus_tunnid>
+					<Reisijate_arv>10</Reisijate_arv>
+					<Lennufirma_nimi>Feedspan</Lennufirma_nimi>
+					<Piletihind>225.28</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>7</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Mong Hsat Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Tsumeb Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>502.29</Kaugus_km>
+					<Kestus_tunnid>18.17</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Jabbersphere</Lennufirma_nimi>
+					<Piletihind>496.07</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>8</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Tuscaloosa Regional Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Juan Mendoza Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>4911.61</Kaugus_km>
+					<Kestus_tunnid>13.43</Kestus_tunnid>
+					<Reisijate_arv>5</Reisijate_arv>
+					<Lennufirma_nimi>Mudo</Lennufirma_nimi>
+					<Piletihind>617.61</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>9</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Chicago Rockford International Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Negage Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>8447.41</Kaugus_km>
+					<Kestus_tunnid>1.04</Kestus_tunnid>
+					<Reisijate_arv>6</Reisijate_arv>
+					<Lennufirma_nimi>Ntags</Lennufirma_nimi>
+					<Piletihind>173.12</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>10</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Tekin Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Kashechewan Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>3586.65</Kaugus_km>
+					<Kestus_tunnid>13.62</Kestus_tunnid>
+					<Reisijate_arv>3</Reisijate_arv>
+					<Lennufirma_nimi>Skimia</Lennufirma_nimi>
+					<Piletihind>568.61</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>11</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Kunua Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Diavik Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>2103.32</Kaugus_km>
+					<Kestus_tunnid>11.90</Kestus_tunnid>
+					<Reisijate_arv>4</Reisijate_arv>
+					<Lennufirma_nimi>Cogibox</Lennufirma_nimi>
+					<Piletihind>862.38</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>12</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Benito Salas Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Mid Delta Regional Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>8780.32</Kaugus_km>
+					<Kestus_tunnid>1.58</Kestus_tunnid>
+					<Reisijate_arv>1</Reisijate_arv>
+					<Lennufirma_nimi>Brainsphere</Lennufirma_nimi>
+					<Piletihind>334.21</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>13</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Mission Field</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Fazenda Barra do Agudo Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>2792.03</Kaugus_km>
+					<Kestus_tunnid>23.51</Kestus_tunnid>
+					<Reisijate_arv>10</Reisijate_arv>
+					<Lennufirma_nimi>Zazio</Lennufirma_nimi>
+					<Piletihind>669.13</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>14</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Palanga International Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Kingaroy Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>9145.35</Kaugus_km>
+					<Kestus_tunnid>8.08</Kestus_tunnid>
+					<Reisijate_arv>9</Reisijate_arv>
+					<Lennufirma_nimi>Yadel</Lennufirma_nimi>
+					<Piletihind>397.22</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>15</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Three Rivers Municipal Dr Haines Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Skagit Regional Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>2709.62</Kaugus_km>
+					<Kestus_tunnid>3.75</Kestus_tunnid>
+					<Reisijate_arv>4</Reisijate_arv>
+					<Lennufirma_nimi>Quinu</Lennufirma_nimi>
+					<Piletihind>388.82</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>16</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Luang Phabang International Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Sardar-e-Jangal Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>9360.40</Kaugus_km>
+					<Kestus_tunnid>16.72</Kestus_tunnid>
+					<Reisijate_arv>4</Reisijate_arv>
+					<Lennufirma_nimi>Babbleblab</Lennufirma_nimi>
+					<Piletihind>838.25</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>17</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Cuneo International Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Qazvin Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>8154.86</Kaugus_km>
+					<Kestus_tunnid>19.39</Kestus_tunnid>
+					<Reisijate_arv>1</Reisijate_arv>
+					<Lennufirma_nimi>Flipstorm</Lennufirma_nimi>
+					<Piletihind>283.49</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>18</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Hato International Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Cotswold Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>135.19</Kaugus_km>
+					<Kestus_tunnid>10.61</Kestus_tunnid>
+					<Reisijate_arv>5</Reisijate_arv>
+					<Lennufirma_nimi>Skivee</Lennufirma_nimi>
+					<Piletihind>785.84</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>19</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Londolozi Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Croydon Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>6185.03</Kaugus_km>
+					<Kestus_tunnid>1.08</Kestus_tunnid>
+					<Reisijate_arv>2</Reisijate_arv>
+					<Lennufirma_nimi>Realbridge</Lennufirma_nimi>
+					<Piletihind>697.20</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>20</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Telêmaco Borba Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Dabo Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>3150.76</Kaugus_km>
+					<Kestus_tunnid>10.58</Kestus_tunnid>
+					<Reisijate_arv>2</Reisijate_arv>
+					<Lennufirma_nimi>Kwilith</Lennufirma_nimi>
+					<Piletihind>722.22</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>21</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Travis Air Force Base</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Mitchell Municipal Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>7339.92</Kaugus_km>
+					<Kestus_tunnid>8.88</Kestus_tunnid>
+					<Reisijate_arv>2</Reisijate_arv>
+					<Lennufirma_nimi>Quinu</Lennufirma_nimi>
+					<Piletihind>955.13</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>22</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Ames Municipal Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Ganzhou Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>5033.51</Kaugus_km>
+					<Kestus_tunnid>10.68</Kestus_tunnid>
+					<Reisijate_arv>10</Reisijate_arv>
+					<Lennufirma_nimi>Thoughtsphere</Lennufirma_nimi>
+					<Piletihind>215.02</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>23</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Leaf Rapids Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Kasompe Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>510.21</Kaugus_km>
+					<Kestus_tunnid>12.15</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Aivee</Lennufirma_nimi>
+					<Piletihind>398.00</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>24</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Serui Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Bakkafjörður Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>1605.65</Kaugus_km>
+					<Kestus_tunnid>2.45</Kestus_tunnid>
+					<Reisijate_arv>3</Reisijate_arv>
+					<Lennufirma_nimi>Babbleset</Lennufirma_nimi>
+					<Piletihind>303.60</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>25</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Miraflores Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Awar Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>plane</Transpordi_liik>
+					<Kaugus_km>2064.85</Kaugus_km>
+					<Kestus_tunnid>4.39</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Flashset</Lennufirma_nimi>
+					<Piletihind>604.79</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>26</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Mayaguana Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Dongsha Island Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>2709.21</Kaugus_km>
+					<Kestus_tunnid>0.17</Kestus_tunnid>
+					<Reisijate_arv>10</Reisijate_arv>
+					<Lennufirma_nimi>Dabshots</Lennufirma_nimi>
+					<Piletihind>280.29</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>27</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Cambridge Dorchester Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Eduardo Gomes International Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>8402.50</Kaugus_km>
+					<Kestus_tunnid>9.32</Kestus_tunnid>
+					<Reisijate_arv>8</Reisijate_arv>
+					<Lennufirma_nimi>Bubblebox</Lennufirma_nimi>
+					<Piletihind>530.97</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>28</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Vung Tau Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Dimmit County Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>train</Transpordi_liik>
+					<Kaugus_km>5183.67</Kaugus_km>
+					<Kestus_tunnid>7.66</Kestus_tunnid>
+					<Reisijate_arv>9</Reisijate_arv>
+					<Lennufirma_nimi>Browsebug</Lennufirma_nimi>
+					<Piletihind>300.43</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>29</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Vanua Balavu Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Gush Katif Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>2566.60</Kaugus_km>
+					<Kestus_tunnid>20.60</Kestus_tunnid>
+					<Reisijate_arv>1</Reisijate_arv>
+					<Lennufirma_nimi>Rhynyx</Lennufirma_nimi>
+					<Piletihind>435.12</Piletihind>
+				</Andmed>
+			</Reis>
+			<Reis>
+				<reis_id>30</reis_id>
+				<Lennujaamad>
+					<Väljumis_lennujaam>Lusambo Airport</Väljumis_lennujaam>
+					<Sõidukoha_lennujaam>Tocumwal Airport</Sõidukoha_lennujaam>
+				</Lennujaamad>
+				<Andmed>
+					<Transpordi_liik>car</Transpordi_liik>
+					<Kaugus_km>4101.41</Kaugus_km>
+					<Kestus_tunnid>3.54</Kestus_tunnid>
+					<Reisijate_arv>4</Reisijate_arv>
+					<Lennufirma_nimi>Gigashots</Lennufirma_nimi>
+					<Piletihind>81.45</Piletihind>
+				</Andmed>
+			</Reis>
+		</Reisid>
+	</Reis>
+</Reisid>
